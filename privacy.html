@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Astro Clash Privacy Policy</title>
+<meta name="description" content="What Astro Clash collects, why, who receives it, how long it is kept and how to delete it.">
+<style>
+:root { color-scheme: light dark; --bg: #f7f8fb; --fg: #1b1f2a; --dim: #5a6273; --line: #d9dde6; --accent: #2f5fd0; --card: #ffffff; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0f1320; --fg: #e6e9f0; --dim: #9aa3b5; --line: #2a3145; --accent: #8fb0ff; --card: #161b2c; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { font-size: 1.7rem; line-height: 1.25; margin: 0.4em 0 0.2em; }
+h2 { font-size: 1.2rem; margin: 2em 0 0.4em; padding-top: 0.6em; border-top: 1px solid var(--line); }
+h3 { font-size: 1.02rem; margin: 1.4em 0 0.3em; }
+p, li { overflow-wrap: anywhere; }
+a { color: var(--accent); }
+.meta { color: var(--dim); font-size: 0.92rem; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; margin: 1em 0; }
+.table { width: 100%; border-collapse: collapse; font-size: 0.94rem; }
+.table th, .table td { text-align: left; vertical-align: top; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+.table th { color: var(--dim); font-weight: 600; }
+nav { font-size: 0.92rem; }
+nav a { margin-right: 14px; }
+code { font-size: 0.92em; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="./">Astro Clash</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete your account</a></nav>
+<h1>Astro Clash Privacy Policy</h1>
+<p class="meta">Effective 27 November 2026 · Pocket Power Labs · <a href="mailto:pocketpowerlabs@gmail.com">pocketpowerlabs@gmail.com</a></p>
+
+<p>This policy explains what the Astro Clash game for Android ("the game") collects, why, who receives it,
+how long it is kept and how to delete it. "We" means Pocket Power Labs, the game's developer.</p>
+
+<div class="card">
+<strong>In short</strong>
+<ul>
+<li>You play without a password. The game recognises your phone by an app-specific device identifier.</li>
+<li>You don't have to link a Google account. If you do, we keep its account ID and email address so you can get your account back on another phone.</li>
+<li>No ads, no advertising ID, no analytics or tracking tools. We never sell your data.</li>
+<li>Crash reports go to Sentry (EU). They carry no name, account or email, and you can turn them off in Settings.</li>
+<li>Settings → <em>Reset progress</em> deletes your account at once. You can also ask by email.</li>
+</ul>
+</div>
+
+<h2>What we collect and why</h2>
+
+<h3>1. A device identifier</h3>
+<p>The first time the game starts, it reads Android's device identifier for apps (<code>ANDROID_ID</code>, which is
+different for each app and each phone). If there isn't one, it makes up a random ID. The game stores this ID on
+your phone and sends it to our server as your sign-in, so you can play without a password. The ID is stored with
+your account. Our balancing log (section 6) keeps only a one-way hash of it.</p>
+
+<h3>2. Your player name</h3>
+<p>New players are called "Player-" with a number until they choose a name. Names must be unique and are
+checked against a list of offensive and staff-like words. <strong>Other players see your name</strong>, with your level,
+title, trophies, and the astronauts and weapons you take into a match, in matches and on the league leaderboard.</p>
+
+<h3>3. Your Google account (only if you link one)</h3>
+<p>In Settings you can link a Google account, which lets you sign in on a new phone and keep your progress. We then
+keep your <strong>Google account ID</strong> and <strong>email address</strong>. Google also sends your name and picture, but
+we delete them straight away. We use the email only to show you which account is linked, and to find your account
+if you ask us to delete it. We never email you marketing.</p>
+
+<h3>4. Game data</h3>
+<p>To run the game: your progress (level, experience, trophies, arena), what you own (astronauts, weapons, shards,
+gold, gems), your loadout, quests, achievements, the season pass, the shop's daily offers, your match results and
+your last 50 matches, and your league standing. Matches run on our server, which also receives your moves.</p>
+
+<h3>5. Purchases</h3>
+<p>Purchases are made and paid for through Google Play. We never see your card or other payment details. Our
+server checks each purchase with Google before granting it. It keeps what you bought and when, whether it was
+refunded, and a record linking a one-way hash of the purchase token to your player ID and the product. That record
+stops the same purchase from being granted twice and lets us take back what a refunded purchase gave (see the
+<a href="terms.html">Terms</a>).</p>
+
+<h3>6. A gameplay log for balancing (testing period only)</h3>
+<p>While the game is in testing, our server logs how each match went: the mode, the map, the result, the levels,
+damage and other match figures, what the match gave you. It also logs every other change to your progress (an
+upgrade, a purchase in the shop, a rename). Each line holds your player ID, and the first one a hash of your device
+ID and your name at the time. We use the log only to balance the game. <strong>The whole log will be deleted when
+testing ends, before the public release.</strong></p>
+
+<h3>7. Crash reports (optional, on by default)</h3>
+<p>If the game crashes or hits an error, a report goes to <strong>Sentry</strong>, our crash-reporting provider, in its
+EU data region (Germany). A report holds what went wrong (the error and where in the code), the phone's model,
+Android version, memory and screen, the game's version, and the last screens opened and server calls made, by
+name only. It holds <strong>no player ID, name, email or game data</strong>, and the game doesn't send your IP address
+with it. To stop sending reports, go to Settings → <em>Send crash reports</em> → Off. With reports off, the
+reporting code doesn't start at all.</p>
+
+<h3>8. Technical data our server handles</h3>
+<p>Like any internet service, our server sees your IP address while you are connected. It doesn't store it in its
+logs. The server's logs record player IDs and match IDs for running and fixing the service.</p>
+
+<h3>On your phone</h3>
+<p>The game also stores on your phone: its settings, a copy of your profile so it opens quickly, and replays of
+recent battles. They stay on the phone and are removed when you uninstall the game or clear its data.</p>
+
+<h2>Who receives your data</h2>
+<ul>
+<li><strong>Oracle Cloud Infrastructure</strong> hosts our server in Marseille, France (EU). They store and process data only on
+our behalf.</li>
+<li><strong>Sentry</strong> (Functional Software, Inc.) receives crash reports, stored in Germany (EU), on our behalf.</li>
+<li><strong>Google</strong> handles payments through Google Play. Our server asks Google to confirm purchases and lists refunds.
+If you link a Google account, Google confirms your sign-in. Google's own <a href="https://policies.google.com/privacy">privacy policy</a> applies to what Google does.</li>
+<li><strong>Other players</strong> see your name and game profile, as described in section 2.</li>
+</ul>
+<p>We don't sell or rent your data, don't share it for advertising, and use no advertising or analytics SDKs.</p>
+
+<h2>How long we keep it</h2>
+<table class="table">
+<tr><th>Data</th><th>Kept</th></tr>
+<tr><td>Account: device ID, name, Google ID and email, progress, purchases granted</td><td>Until you delete your account</td></tr>
+<tr><td>Purchase records (hashed token, product, player ID)</td><td>After deletion too, without your name or email, for refunds and to prevent fraud</td></tr>
+<tr><td>Gameplay log (testing)</td><td>Deleted when testing ends. After an in-app deletion your lines stay, with no name, until then. An email request deletes them at once.</td></tr>
+<tr><td>Match records (players' IDs and names, the result)</td><td>Kept for the match history. The moves are removed after 30 days. An email request removes your name.</td></tr>
+<tr><td>Server logs</td><td>Overwritten as new logs arrive, and cleared at every server update</td></tr>
+<tr><td>Database backups</td><td>14 days on the server, 30 days in our off-server copy</td></tr>
+<tr><td>Crash reports</td><td>Up to 90 days at Sentry</td></tr>
+</table>
+<p>Your name can remain in other players' lists of recent matches, as an opponent they played.</p>
+
+<h2>Deleting your data</h2>
+<p>See <a href="delete-account.html">Delete your Astro Clash account</a>. In short: in the game, Settings →
+<em>Reset progress</em> deletes your account at once (Google link, email, device link, progress and what you own).
+Or email us your player ID, and we delete the account, your gameplay log lines and your name in match records.
+Copies in backups expire within 30 days.</p>
+
+<h2>Security</h2>
+<p>All traffic between the game and our server is encrypted (HTTPS and secure WebSockets). The database isn't
+reachable from the internet. Only the developer can access the server.</p>
+
+<h2>Children</h2>
+<p>Astro Clash is for players aged 13 and over and is not directed at children. We don't knowingly collect data from
+children under 13. If you believe a child under 13 has played, email us and we will delete the account.</p>
+
+<h2>Your rights</h2>
+<p>Depending on where you live (for example under the EU's GDPR), you may have the right to access, correct, delete
+or receive a copy of your data, to object to how we use it, and to complain to a data protection authority. We use
+your data to provide the game you asked for (account, matches, purchases), and for our legitimate interests in
+balancing the game and fixing crashes. You can turn crash reports off. To use any of these rights, email us with
+your player ID.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, we update this page and its date. If a change affects what we collect, we also say so in
+the game.</p>
+
+<h2>Contact</h2>
+<p>Pocket Power Labs, <a href="mailto:pocketpowerlabs@gmail.com">pocketpowerlabs@gmail.com</a></p>
+</main>
+</body>
+</html>

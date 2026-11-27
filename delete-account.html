@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete Your Astro Clash Account</title>
+<meta name="description" content="How to delete your Astro Clash account and data, in the game or by email, and what is deleted or kept.">
+<style>
+:root { color-scheme: light dark; --bg: #f7f8fb; --fg: #1b1f2a; --dim: #5a6273; --line: #d9dde6; --accent: #2f5fd0; --card: #ffffff; }
+@media (prefers-color-scheme: dark) { :root { --bg: #0f1320; --fg: #e6e9f0; --dim: #9aa3b5; --line: #2a3145; --accent: #8fb0ff; --card: #161b2c; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { font-size: 1.7rem; line-height: 1.25; margin: 0.4em 0 0.2em; }
+h2 { font-size: 1.2rem; margin: 2em 0 0.4em; padding-top: 0.6em; border-top: 1px solid var(--line); }
+p, li { overflow-wrap: anywhere; }
+a { color: var(--accent); }
+.meta { color: var(--dim); font-size: 0.92rem; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; margin: 1em 0; }
+nav { font-size: 0.92rem; }
+nav a { margin-right: 14px; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="./">Astro Clash</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+<h1>Delete your Astro Clash account</h1>
+<p class="meta">Astro Clash, by Pocket Power Labs · <a href="mailto:pocketpowerlabs@gmail.com">pocketpowerlabs@gmail.com</a></p>
+
+<h2>In the game (immediate)</h2>
+<ol>
+<li>Open Astro Clash while connected to the internet.</li>
+<li>On the main (Battle) screen, tap the <strong>menu</strong> button at the top right. Settings opens.</li>
+<li>Scroll to the bottom and tap <strong>Reset progress</strong>, then confirm with <strong>Reset</strong>.</li>
+</ol>
+<p>Your account is deleted on our server at once, and the game starts over as a new player. If you are in the middle of
+an online match, finish it first.</p>
+
+<h2>By email</h2>
+<div class="card">
+<p>Send an email to <a href="mailto:pocketpowerlabs@gmail.com?subject=Delete%20my%20Astro%20Clash%20account">pocketpowerlabs@gmail.com</a>
+with the subject <strong>Delete my Astro Clash account</strong> and one of these:</p>
+<ul>
+<li>your <strong>player ID</strong>: tap your name or level at the top of the screen to open your profile. The ID is at the bottom
+(tap it to copy). It is also under Settings → Account.</li>
+<li>or, if you linked a Google account, send the email <strong>from that Google address</strong>.</li>
+</ul>
+<p>We delete the account within 30 days, usually within a few days, and reply when it's done. We may ask you to
+confirm that the account is yours.</p>
+</div>
+
+<h2>What is deleted</h2>
+<ul>
+<li>Your account and its sign-ins: the device identifier, the linked Google account ID and email address.</li>
+<li>Your player name, progress, astronauts, weapons, gold, gems, shards, season pass, quests, achievements, match
+history and league entry.</li>
+<li>Purchases you made: the items they gave are gone with the account.</li>
+<li>With an email request: also your lines in the gameplay log we keep during testing, and your name in our match
+records.</li>
+</ul>
+
+<h2>What is kept, and for how long</h2>
+<ul>
+<li><strong>Purchase records</strong>: a one-way hash of each purchase token, the product and the player ID, without your
+name or email. Kept so a purchase can't be granted twice and refunds can be handled.</li>
+<li><strong>Gameplay log</strong> (testing only): after an in-app deletion, your lines stay without your name, tied only to a
+one-way hash of your device ID, until the whole log is deleted when testing ends. An email request deletes them
+at once.</li>
+<li><strong>Match records</strong>: results stay in other players' histories, with your name as their opponent.</li>
+<li><strong>Backups</strong>: copies of the database expire within 30 days.</li>
+<li><strong>Crash reports</strong> at Sentry hold no account data and expire within 90 days.</li>
+<li><strong>Google Play</strong> keeps its own record of your orders. See your Google account to manage it.</li>
+</ul>
+<p>More detail in the <a href="privacy.html">Privacy Policy</a>.</p>
+</main>
+</body>
+</html>
